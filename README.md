@@ -40,7 +40,7 @@ Select any text anywhere on your Mac — Slack, Gmail, Notion, VS Code, Notes, a
 
 ### Step 1 — Download
 
-Download `Keymo.dmg` from the [latest release](https://github.com/yourname/keymo/releases/latest).
+Download `Keymo.dmg` from the [latest release](https://github.com/vishalsharmae/keymo/releases/latest).
 
 ### Step 2 — Install
 
