@@ -60,7 +60,7 @@ Because Keymo is distributed outside the App Store, macOS will show a security w
 5. Click **Open Anyway** next to the Keymo message
 6. Enter your Mac password → click **Open**
 
-**Option B — Terminal (faster):**
+**Option B — Terminal (faster & recommeded):**
 ```bash
 xattr -cr /Applications/Keymo.app
 ```
